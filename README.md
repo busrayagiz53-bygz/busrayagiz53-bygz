@@ -1,4 +1,4 @@
-# 👩‍💻 Hey, I'm Büşra Yağız!  
+# 👩‍💻 Hey, I'm Büşra Yağız!  👋
 
 🎓 **Software Engineering student at Bahçeşehir University**  
 💡 For me, technology is not just a profession—it’s a **powerful tool for transformation**.  
